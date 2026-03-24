@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Heading -->
+    <div class="header">
+        <h1>AI TOOLS 🚀</h1>
+        <p>Welcome! Please login to continue</p>
+    </div>
+
+    <!-- LOGIN SECTION -->
+    <div class="wrapper">
+        <div class="login-card">
+            <h2>Login</h2>
+
+            <!-- 👇 Form add kiya -->
+            <form onsubmit="login(event)">
+                <input type="text" placeholder="Username" required>
+                <input type="password" placeholder="Password" required>
+
+                <button type="submit">Login</button>
+            </form>
+
+        </div>
+    </div>
+
+    <script>
+        function login(event) {
+            event.preventDefault(); // page reload rokega
+            window.location.href = "home.html";
+        }
+    </script>
+
+</body>
+</html>
